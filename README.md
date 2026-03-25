@@ -8,6 +8,8 @@ Possible applications:
 Possible extensions:
 - higher symmetries
 
+Example fractals:
+
 <table width=100%>
     <tr>
         <td><img src="./images/data_1.png" width="100%"></img></td>
@@ -25,3 +27,5 @@ Possible extensions:
         <td><img src="./images/data_9.png"></img></td>
     </tr>
 </table>
+
+note: this is not a representative sample of the encoding space
