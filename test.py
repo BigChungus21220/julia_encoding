@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-from generate_batch import generate_batch
+from generate_datset import generate_batch
 import math
 
 def disp_imgs(imgs, cols = 8):

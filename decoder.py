@@ -7,7 +7,7 @@ def mul(M,a,b):
 def decode_torch_batch(x, resolution=128, subsample=3, iterations=20, view_range=(-5,5), device="cuda"):
     """
     x: (B, 8) stack of encodings
-    returns: (B, res, res) unsqueezed stack of fractal images
+    returns: (B, 1, res, res) stack of fractal images
     """
 
     B = x.shape[0]
